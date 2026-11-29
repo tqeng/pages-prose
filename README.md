@@ -18,15 +18,6 @@ These are demo identities, not secure accounts. Records share one browser origin
 
 The Deliverable 2.1 test documentation covers core functionality: eight functional requirements (FR1-FR8) and three non-functional requirements (NFR1-NFR3), traced to **10 detailed test cases**. 
 
-## Docs
-
-- [Deliverable 2.2 report and test results](docs/Pages-and-Prose-2.2.md) · [User manual](docs/Pages-and-Prose-2.2.md#user-manual) · [Updated iteration plan](docs/Pages-and-Prose-2.2.md#updated-iteration-plan)
-
-- [Test plan](docs/testing/test-plan.md)
-- [10 detailed cases](docs/testing/test-cases.md) and [structured cases](docs/testing/test-cases.json)
-- [Traceability matrix](docs/testing/traceability.csv)
-- Prototype screenshots: [discovery screen](docs/evidence/prototype-discover.png) (TC-003) and [book screen](docs/evidence/prototype-book.png) (TC-004 to TC-008)
-
 ## Structure
 
 `src/ui.mjs` handles presentation; `src/core.mjs` handles rules; `src/storage.mjs` implements adapters; `src/catalogue.mjs` holds fixtures. `docs/testing/` holds the manual test documentation.
