@@ -1,5 +1,3 @@
-# Pages & Prose
-
 Team 8's DIGT2107 community reading prototype. Discover a book, save it to a shelf, record progress, review it and join a spoiler-aware discussion.
 
 ## Run the prototype
@@ -18,7 +16,7 @@ For step-by-step instructions on shelves, progress, reviews, and discussions, se
 
 ## Tests
 
-The Deliverable 2.1 test documentation covers core functionality: eight functional requirements (FR1-FR8) and three non-functional requirements (NFR1-NFR3), traced to **10 detailed test cases**. 
+The Deliverable 2.2 test documentation covers core functionality.
 
 ## Structure
 
