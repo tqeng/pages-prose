@@ -20,6 +20,8 @@ The Deliverable 2.1 test documentation covers core functionality: eight function
 
 ## Docs
 
+- [Deliverable 2.2 report and test results](docs/Pages-and-Prose-2.2.md) · [User manual](docs/Pages-and-Prose-2.2.md#user-manual) · [Updated iteration plan](docs/Pages-and-Prose-2.2.md#updated-iteration-plan)
+
 - [Test plan](docs/testing/test-plan.md)
 - [10 detailed cases](docs/testing/test-cases.md) and [structured cases](docs/testing/test-cases.json)
 - [Traceability matrix](docs/testing/traceability.csv)
