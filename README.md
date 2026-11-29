@@ -14,6 +14,8 @@ Open http://127.0.0.1:3000 and choose Alice or Bob from **Demo reader**. Search 
 
 These are demo identities, not secure accounts. Records share one browser origin and are inspectable with browser tools. Use sample data only. There is no server authentication, shared database or production privacy boundary. Browser data can be cleared; malformed saved JSON currently needs local storage reset. The interface uses a simple black-and-white wireframe layout with book-cover placeholders.
 
+For step-by-step instructions on shelves, progress, reviews, and discussions, see the [User Manual](USER_MANUAL.md).
+
 ## Tests
 
 The Deliverable 2.1 test documentation covers core functionality: eight functional requirements (FR1-FR8) and three non-functional requirements (NFR1-NFR3), traced to **10 detailed test cases**. 
